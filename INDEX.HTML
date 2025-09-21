@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Saúde+</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f8fb;
+        }
+        header {
+            background: #0077b6;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h1, h2 {
+            color: #023e8a;
+        }
+        .servicos, .equipe {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+            width: 280px;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        form input, form select, form button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            background: #0077b6;
+            color: #fff;
+            cursor: pointer;
+            border: none;
+        }
+        footer {
+            text-align: center;
+            background: #023e8a;
+            color: #fff;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Clínica Saúde+</h1>
+        <p>Cuidando de você em todas as fases da vida</p>
+    </header>
+
+    <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="servicos">
+        <h2>Serviços da Clínica</h2>
+        <div class="servicos">
+            <div class="card">
+                <img src="https://www.seconci-rio.com.br/wp-content/uploads/2015/05/Atendimento-Medico.png" alt="Atendimento médico">
+                <h3>Atendimento Médico</h3>
+                <p>Consultas com clínico geral e diversas especialidades.</p>
+            </div>
+            <div class="card">
+                <img src="https://www.clinicaredemaissaude.com.br/upload/blog/sjnjvc20FOYVOxMbeWRzXYPDbPnjlj8S0VOhtm9P.jpeg" alt="Exames laboratoriais">
+                <h3>Exames Laboratoriais</h3>
+                <p>Coleta e análise de exames com resultado rápido e confiável.</p>
+            </div>
+            <div class="card">
+                <img src="https://img.freepik.com/fotos-gratis/nutricionista-segurando-frutas-e-legumes_23-2148894001.jpg" alt="Nutricionista">
+                <h3>Aconselhamento Nutricional</h3>
+                <p>Planos alimentares personalizados para sua saúde.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipe">
+        <h2>Nossa Equipe</h2>
+        <div class="equipe">
+            <div class="card">
+                <img src="https://clinicaimed.com.br/wp-content/uploads/2023/02/Encontrando-o-melhor-medico-clinico-geral-em-Sorocaba.jpg" alt="Dr. João">
+                <h3>Dr. João Silva</h3>
+                <p>Clínico Geral</p>
+            </div>
+            <div class="card">
+                <img src="https://blog.portalpos.com.br/wp-content/uploads/2022/02/carreira-de-nutricionista.jpg" alt="Dra. Maria">
+                <h3>Dra. Maria Santos</h3>
+                <p>Nutricionista</p>
+            </div>
+            <div class="card">
+                <img src="https://media.istockphoto.com/id/1778188472/pt/foto/doctor-examining-x-ray-images-in-mri-control-room.jpg?s=2048x2048&w=is&k=20&c=KLcLh-yAj6kcrblMoWIJtQ9Q9aY7to_ut0VYTvCSvxQ=" alt="Dr. Pedro">
+                <h3>Dr. Pedro Almeida</h3>
+                <p>Radiologista</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" required>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail" required>
+            
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" placeholder="Digite sua cidade" required>
+            
+            <label for="estado">Estado:</label>
+            <select id="estado" required>
+                <option value="">Selecione</option>
+                <option>SP</option>
+                <option>RJ</option>
+                <option>MG</option>
+                <option>DF</option>
+                <option>Outros</option>
+            </select>
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Clínica Saúde+. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
